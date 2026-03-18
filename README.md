@@ -1,0 +1,2 @@
+# InventoryProject
+Django InventoryApp
